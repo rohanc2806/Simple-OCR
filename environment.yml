@@ -1,0 +1,16 @@
+name: ocr_translate
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - tesseract
+  - pytesseract
+  - pillow
+  - opencv
+  - tkinter
+  - numpy
+  - pip
+  - pip:
+    - googletrans==4.0.0rc1
+    - pyttsx3

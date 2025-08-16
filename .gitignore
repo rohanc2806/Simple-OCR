@@ -1,0 +1,36 @@
+src/__pycache__
+/output
+/.vscode
+/Other files
+
+# Python cache / artifacts
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+__pycache__/
+
+# Conda / environments
+.env
+.venv
+env/
+venv/
+*.conda
+*.egg-info/
+*.egg
+
+# Jupyter notebook checkpoints (if you use notebooks)
+.ipynb_checkpoints/
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Build / dist (if packaging later)
+build/
+dist/
